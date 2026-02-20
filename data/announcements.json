@@ -1,0 +1,16 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Welcome to the Tenant Portal!",
+      "body": "Stay tuned for community updates and events.",
+      "date": "2026-02-01"
+    },
+    {
+      "id": 2,
+      "title": "Scheduled Maintenance",
+      "body": "Elevator maintenance on Feb 25th, 9am-12pm.",
+      "date": "2026-02-18"
+    }
+  ]
+}

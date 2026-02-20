@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1771622614.760828",
+    "tenant_name": "hardik",
+    "unit_number": "402",
+    "issue_description": "water leakage",
+    "timestamp": "2026-02-21T02:53:34.760842",
+    "ai_triage": "Plumbing | High",
+    "image": "None"
+  },
+  {
+    "id": "1771622645.791972",
+    "tenant_name": "hardik",
+    "unit_number": "402",
+    "issue_description": "fan is slow",
+    "timestamp": "2026-02-21T02:54:05.792000",
+    "ai_triage": "HVAC | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771622691.182341",
+    "tenant_name": "hardik",
+    "unit_number": "3024",
+    "issue_description": "fan not working",
+    "timestamp": "2026-02-21T02:54:51.182358",
+    "ai_triage": "Electrical | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771622708.18625",
+    "tenant_name": "hardik",
+    "unit_number": "3024",
+    "issue_description": "fan slow",
+    "timestamp": "2026-02-21T02:55:08.186260",
+    "ai_triage": "HVAC | Medium",
+    "image": "None"
+  }
+]
