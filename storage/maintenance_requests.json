@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1771622614.760828",
+    "tenant_name": "hardik",
+    "unit_number": "402",
+    "issue_description": "water leakage",
+    "timestamp": "2026-02-21T02:53:34.760842",
+    "ai_triage": "Plumbing | High",
+    "image": "None"
+  },
+  {
+    "id": "1771622645.791972",
+    "tenant_name": "hardik",
+    "unit_number": "402",
+    "issue_description": "fan is slow",
+    "timestamp": "2026-02-21T02:54:05.792000",
+    "ai_triage": "HVAC | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771622691.182341",
+    "tenant_name": "hardik",
+    "unit_number": "3024",
+    "issue_description": "fan not working",
+    "timestamp": "2026-02-21T02:54:51.182358",
+    "ai_triage": "Electrical | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771622708.18625",
+    "tenant_name": "hardik",
+    "unit_number": "3024",
+    "issue_description": "fan slow",
+    "timestamp": "2026-02-21T02:55:08.186260",
+    "ai_triage": "HVAC | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771681500.879405",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "water leakage",
+    "timestamp": "2026-02-21T19:15:00.879418",
+    "ai_triage": "Plumbing | High",
+    "image": "None"
+  },
+  {
+    "id": "1771681541.742303",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "house on fire",
+    "timestamp": "2026-02-21T19:15:41.742315",
+    "ai_triage": "Fire | Critical",
+    "image": "None"
+  },
+  {
+    "id": "1771681560.550636",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "robber in my house, call 911",
+    "timestamp": "2026-02-21T19:16:00.550649",
+    "ai_triage": "Security | Critical",
+    "image": "None"
+  },
+  {
+    "id": "1771681578.289058",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "pothole spotted",
+    "timestamp": "2026-02-21T19:16:18.289076",
+    "ai_triage": "Exterior | Medium",
+    "image": "None"
+  },
+  {
+    "id": "1771681625.28413",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "street not cleaned today",
+    "timestamp": "2026-02-21T19:17:05.284141",
+    "ai_triage": "Groundskeeping | Low",
+    "image": "None"
+  },
+  {
+    "id": "1771681661.669005",
+    "tenant_name": "hardik",
+    "unit_number": "204",
+    "issue_description": "street not cleaned today",
+    "timestamp": "2026-02-21T19:17:41.669029",
+    "ai_triage": "Common Area Maintenance | Low",
+    "image": "storage\\1771681661.669005_Coding.PNG"
+  }
+]

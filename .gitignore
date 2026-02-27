@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Streamlit cache and logs
+.streamlit/
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Data and storage (if you want to keep local only)
+storage/*.png
+storage/*.jpg
+storage/*.jpeg
+
+# Node/React/JS artifacts (if any left)
+node_modules/
+build/
+dist/
