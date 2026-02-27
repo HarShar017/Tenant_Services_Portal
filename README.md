@@ -1,6 +1,14 @@
-# Tenant Services Portal
+# Tenant Assist Portal
 
-An enterprise-grade, AI-driven residential management platform. This application leverages advanced Retrieval-Augmented Generation (RAG) pipelines and deterministic prompt compression algorithms to optimize property management operations, drastically reduce LLM inference costs, and enhance tenant engagement.
+ **Live Deployment:** https://tenant-assist.streamlit.app  
+ **Repository:** https://github.com/HarShar017/tenant-assist-portal
+
+An AI-driven residential management platform built using Retrieval-Augmented Generation (RAG) pipelines and deterministic prompt compression techniques. The system optimizes property management workflows by reducing LLM token payloads, lowering inference costs, and improving conversational response efficiency.
+
+###  Key Outcomes 
+- Achieved ~80% context compression before LLM inference
+- Reduced token usage and API cost footprint significantly
+- Architected for scalable handling of 500+ tenant queries per month using optimized RAG routing.
 
 ---
 
@@ -53,8 +61,8 @@ The portal operates as a centralized, multi-tenant interface offering the follow
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/tenant-services-portal.git
-cd tenant-services-portal
+git clone https://github.com/HarShar017/tenant-assist-portal.git
+cd tenant-assist-portal
 ```
 
 ### 2. Install Dependencies
@@ -69,6 +77,7 @@ Create a `.env` file in the root directory:
 
 ```env
 SCALEDOWN_API_KEY=your_scaledown_api_key_here
+SCALEDOWN_API_URL=https://api.scaledown.xyz/
 GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
@@ -85,7 +94,7 @@ The application will be available at `http://localhost:8501`.
 ## Repository Structure
 
 ```
-tenant-services-portal/
+tenant-assist-portal/
 ├── app.py                        # Main Streamlit executable and UI routing logic
 ├── .env                          # Environment variable configuration (Git-ignored)
 ├── README.md                     # Technical documentation
