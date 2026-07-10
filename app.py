@@ -132,7 +132,7 @@ def generate_llm_response(query, compressed_context):
 if "current_page" not in st.session_state:
     st.session_state.current_page = "Dashboard"
 
-st.sidebar.markdown("### :material/account_circle: Hardik Sharma")
+st.sidebar.markdown("### :material/account_circle: User101")
 st.sidebar.caption("Unit 402 • Standard Lease")
 st.sidebar.divider()
 
